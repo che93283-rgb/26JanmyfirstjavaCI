@@ -5,7 +5,7 @@ import java.time.format.DateTimeFormatter;
 public class Helloworld {
     public static void main(String[] args) {
         // Create a date for January 26th
-        LocalDate date = LocalDate.of(2024, Month.JANUARY, 56);
+        LocalDate date = LocalDate.of(2024, Month.JANUARY, 30);
         
         System.out.println("===== Information about January 26th =====");
         System.out.println("Date: " + date);
